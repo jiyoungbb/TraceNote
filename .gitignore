@@ -1,0 +1,5 @@
+.DS_Store
+.env*
+node_modules/
+# 실제 회의 내용이 담긴 저장 결과
+TraceNote_*.html
